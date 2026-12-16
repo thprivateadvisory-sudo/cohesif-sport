@@ -1295,6 +1295,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   flex-direction: column;
 }
 .infra-item.mother {
+  grid-column: span 3;
   background: linear-gradient(160deg, rgba(196,152,74,.16) 0%, var(--card) 70%);
   border-color: var(--gold-line);
 }
@@ -2036,6 +2037,7 @@ footer::before {
 @media (max-width: 1180px) {
   .n-links a { padding: 9px 10px; }
   .infra-grid { grid-template-columns: repeat(2, 1fr); }
+  .infra-item.mother { grid-column: auto; }
   .plans-table { grid-template-columns: repeat(2, 1fr); }
   .events-grid { grid-template-columns: repeat(2, 1fr); }
   .cities-grid { grid-template-columns: repeat(3, 1fr); }
@@ -2517,7 +2519,7 @@ footer::before {
       <div class="infra-item card up">
         <div class="infra-tag">Cohesif Agro</div>
         <h3>Agroalimentaire & Sourcing</h3>
-        <p>Sourcing d'équipements IAA et de restauration collective pour clubs. Conformité CE garantie, 35-55 % d'économies sur les achats.</p>
+        <p>Distributeurs automatiques pour la buvette (café, glaces, pizzas) et équipements de restauration pour clubs. Conformité CE garantie, 35-55 % d'économies sur les achats.</p>
         <a href="https://cohesifagro.fr" target="_blank" rel="noopener noreferrer" class="infra-link">cohesifagro.fr</a>
       </div>
       <div class="infra-item card up">
@@ -2526,13 +2528,65 @@ footer::before {
         <p>Négoce de matériaux de construction : bois, métaux, isolants, cloisons. La matière première de vos chantiers sportifs.</p>
         <a href="https://cohesifnegoce.fr" target="_blank" rel="noopener noreferrer" class="infra-link">cohesifnegoce.fr</a>
       </div>
+      <div class="infra-item card up">
+        <div class="infra-tag">Cohesif Leasing</div>
+        <h3>Financement</h3>
+        <p>Éclairage, minibus, distributeurs, matériel d'entretien : financés en mensualités, de 5&nbsp;000&nbsp;€ à 150&nbsp;000&nbsp;€, réponse en 48 h.</p>
+        <a href="https://cohesifleasing.fr" target="_blank" rel="noopener noreferrer" class="infra-link">cohesifleasing.fr</a>
+      </div>
+      <div class="infra-item card up">
+        <div class="infra-tag">Cohesif Net</div>
+        <h3>Nettoyage</h3>
+        <p>Vestiaires, club-house et locaux après événement, en contrat régulier ou ponctuel. Intervention en Lorraine.</p>
+        <a href="https://cohesifnet.fr" target="_blank" rel="noopener noreferrer" class="infra-link">cohesifnet.fr</a>
+      </div>
       <div class="infra-item card mother up">
         <div class="infra-tag">Groupe Cohesif</div>
         <h3>La Maison Mère</h3>
-        <p>Huit pôles réunis. Paris 15e. La force du collectif au service de chaque club et de chaque territoire.</p>
+        <p>Dix pôles réunis. Paris 15e. La force du collectif au service de chaque club et de chaque territoire.</p>
         <a href="https://groupecohesif.fr" target="_blank" rel="noopener noreferrer" class="infra-link">groupecohesif.fr</a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ════════════════════ PACK CLUB 2027 ════════════════════ -->
+<section class="sec" id="pack-club-2027" aria-label="Pack Club 2027 : équiper et financer son club">
+  <div class="wrap">
+    <div class="sec-header-2col">
+      <div class="up">
+        <div class="sec-tag">Nouveau · Saison 2027</div>
+        <h2 class="sec-title">Pack Club 2027.<br><span class="faint">Équiper sans avancer un euro.</span></h2>
+      </div>
+      <p class="sec-body up">
+        Un seul audit, quatre chantiers qui font baisser les charges et rentrer des recettes. Cohesif Sport coordonne les pôles du groupe et monte les dossiers de subventions : <strong>Projet Sportif Fédéral de l'ANS</strong>, <strong>FAFA de la FFF</strong>, région et commune.
+      </p>
+    </div>
+    <div class="infra-grid">
+      <div class="infra-item card up">
+        <div class="infra-tag">Cohesif Energy</div>
+        <h3>Éclairage LED du terrain</h3>
+        <p>Jusqu'à 60 % d'économies sur l'éclairage, avec les primes CEE et le dossier FAFA de la FFF montés pour vous.</p>
+      </div>
+      <div class="infra-item card up">
+        <div class="infra-tag">Cohesif Agro</div>
+        <h3>Buvette automatique</h3>
+        <p>Distributeurs de café, glaces ou pizzas : une recette en plus pour le club, sans bénévole derrière le comptoir.</p>
+      </div>
+      <div class="infra-item card up">
+        <div class="infra-tag">Cohesif Auto + Energy</div>
+        <h3>Mobilité du club</h3>
+        <p>Minibus pour les déplacements des équipes et bornes de recharge au stade pour les familles et les éducateurs.</p>
+      </div>
+      <div class="infra-item card up">
+        <div class="infra-tag">Cohesif Leasing</div>
+        <h3>Tout en mensualités</h3>
+        <p>Le club équipe ses installations sans avance de trésorerie, avec un loyer mensuel calé sur son budget.</p>
+      </div>
+    </div>
+    <p class="sec-body up" style="margin-top:28px;max-width:none">
+      Les campagnes de subventions se préparent en début d'année : un audit en janvier permet d'avoir des devis prêts pour les dossiers du printemps. <a href="#contact" class="infra-link" style="display:inline-flex">Demander l'audit gratuit</a>
+    </p>
   </div>
 </section>
 
