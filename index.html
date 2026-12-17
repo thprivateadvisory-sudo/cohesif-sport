@@ -2140,6 +2140,7 @@ footer::before {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 </style>
+  <script src="/cohesif-lien.js" defer></script>
 </head>
 <body>
 
@@ -3025,7 +3026,7 @@ footer::before {
       </div>
     </div>
     <div class="up">
-      <form id="contactForm" class="form-card card" action="https://formspree.io/f/mzdnndna" method="POST">
+      <form id="contactForm" class="form-card card" action="https://espace-groupe-cohesif.muddy-fog-dddb.workers.dev/api/public/lead" method="POST">
         <input type="hidden" name="_subject" value="Nouvelle demande - Cohesif Sport">
         <div class="fg-2">
           <div class="fg"><label for="f-prenom">Prénom</label><input id="f-prenom" type="text" name="prenom" placeholder="Jean" autocomplete="given-name" required></div>
@@ -3172,7 +3173,7 @@ function toggleFaq(btn){
     if(btn){ btn.disabled = true; btn.textContent = 'Envoi en cours…'; }
 
     var data = new FormData(form);
-    fetch('https://formspree.io/f/mzdnndna', {
+    fetch('https://espace-groupe-cohesif.muddy-fog-dddb.workers.dev/api/public/lead', {
       method: 'POST',
       body: data,
       headers: { 'Accept': 'application/json' }
