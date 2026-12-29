@@ -13,85 +13,91 @@
     {
       id: 'gestion',
       question: 'Gestion de club',
-      answer: 'Cohesif Sport prend en charge toute l\'administration de votre club : affiliations FFF, licences, déclarations annuelles, conformité réglementaire. Vous gérez le terrain, on gère les papiers. ⚽',
+      answer: 'Cohesif Sport prend en charge toute l\'administration de votre club : affiliations FFF, licences, déclarations annuelles, conformité réglementaire. Vous gérez le terrain, on gère les papiers. ⚽',
       suggestions: ['Affiliations FFF', 'Subventions', 'Tarifs']
     },
     {
       id: 'affiliations',
       question: 'Affiliations FFF',
-      answer: 'Nous gérons les démarches d\'affiliation FFF et Ligue régionale pour votre club : dossiers, renouvellements, conformité. Fini les délais dépassés et les dossiers mal remplis. ✅',
+      answer: 'Nous gérons les démarches d\'affiliation FFF et Ligue régionale pour votre club : dossiers, renouvellements, conformité. Fini les délais dépassés et les dossiers mal remplis. ✅',
       suggestions: ['Gestion de club', 'Licences', 'Subventions']
     },
     {
       id: 'licences',
       question: 'Licences',
-      answer: 'Gestion complète des licences joueurs et encadrants : création, renouvellement, mutations. Nous gérons le suivi administratif pour que votre équipe soit toujours en règle avant les matchs. 📋',
+      answer: 'Gestion complète des licences joueurs et encadrants : création, renouvellement, mutations. Nous gérons le suivi administratif pour que votre équipe soit toujours en règle avant les matchs. 📋',
       suggestions: ['Affiliations FFF', 'Gestion de club', 'Tarifs']
     },
     {
       id: 'subventions',
       question: 'Subventions',
-      answer: 'Nous identifions et montons les dossiers de subvention pour votre club : CNDS, collectivités locales, fonds régionaux. Beaucoup de clubs laissent des milliers d\'euros sur la table par manque de temps — on s\'en occupe. 💰',
+      answer: 'Nous identifions et montons les dossiers de subvention pour votre club : Agence nationale du Sport (ANS), aides de la FFF, collectivités locales, fonds régionaux. Beaucoup de clubs laissent des milliers d\'euros sur la table par manque de temps — on s\'en occupe. 💰',
       suggestions: ['Gestion de club', 'Infrastructure', 'Devis gratuit']
     },
     {
       id: 'academy',
       question: 'Academy U6-U18',
-      answer: 'Nous développons et gérons votre académie football : programme pédagogique U6 à U18, stages intensifs, analyse vidéo, suivi individuel, détection. Une structure pro pour vos jeunes talents. ⭐',
+      answer: 'Nous développons et gérons votre académie football : programme pédagogique U6 à U18, stages intensifs, analyse vidéo, suivi individuel, détection. Une structure pro pour vos jeunes talents. ⭐',
       suggestions: ['Stages football', 'Programme Elite', 'Tarifs']
     },
     {
       id: 'stages',
       question: 'Stages football',
-      answer: 'Organisation de stages football pendant les vacances scolaires : encadrement, programme technique, internat possible. Une source de revenus pour le club et une opportunité pour les jeunes. 🏃',
+      answer: 'Organisation de stages football pendant les vacances scolaires : encadrement, programme technique, internat possible. Une source de revenus pour le club et une opportunité pour les jeunes. 🏃',
       suggestions: ['Academy U6-U18', 'Programme Elite', 'Tarifs']
     },
     {
       id: 'elite',
       question: 'Programme Elite',
-      answer: 'Notre Programme Elite accompagne les meilleurs profils de votre académie : détection avancée, stages de haut niveau, mise en relation avec des clubs pros. Pour les joueurs qui visent plus haut. 🌟',
+      answer: 'Notre Programme Elite accompagne les meilleurs profils de votre académie : détection avancée, stages de haut niveau, mise en relation avec des clubs pros. Pour les joueurs qui visent plus haut. 🌟',
       suggestions: ['Academy U6-U18', 'Stages football', 'Contact']
     },
     {
       id: 'infrastructure',
       question: 'Infrastructure sportive',
-      answer: 'Nous pilotons vos chantiers sportifs : terrain synthétique, vestiaires, tribunes, éclairage LED, panneaux solaires. Jusqu\'à 60% d\'économies sur vos charges énergétiques. Nous gérons tout, de l\'étude à la livraison. 🏟️',
+      answer: 'Nous pilotons vos chantiers sportifs : terrain synthétique, vestiaires, tribunes, éclairage LED, panneaux solaires. Jusqu\'à 60 % d\'économies sur vos charges énergétiques. Nous gérons tout, de l\'étude à la livraison. 🏟️',
       suggestions: ['Subventions', 'Transition énergétique', 'Devis gratuit']
     },
     {
       id: 'energie',
       question: 'Transition énergétique',
-      answer: 'En partenariat avec Cohesif Energy, nous installons éclairage LED et panneaux solaires pour vos infrastructures sportives. Économies pouvant atteindre 60% sur la facture d\'énergie. 🌱',
+      answer: 'En partenariat avec Cohesif Energy, nous installons éclairage LED et panneaux solaires pour vos infrastructures sportives. Économies pouvant atteindre 60 % sur la facture d\'énergie. 🌱',
       suggestions: ['Infrastructure sportive', 'Subventions', 'Devis gratuit']
+    },
+    {
+      id: 'pack2027',
+      question: 'Pack Club 2027',
+      answer: 'Un seul audit pour équiper votre club : éclairage LED du terrain, buvette automatique, minibus et bornes de recharge, le tout finançable en mensualités. Nous montons aussi les dossiers de subvention ; mieux vaut les préparer dès janvier. 🚀',
+      suggestions: ['Subventions', 'Transition énergétique', 'Audit gratuit']
     },
     {
       id: 'partenariats',
       question: 'Partenariats & sponsors',
-      answer: 'Nous prospectons des sponsors locaux et régionaux pour votre club : identification, approche, rédaction de propositions, négociation. Vos bénévoles libérés de cette tâche chronophage. 🤝',
+      answer: 'Nous prospectons des sponsors locaux et régionaux pour votre club : identification, approche, rédaction de propositions, négociation. Vos bénévoles libérés de cette tâche chronophage. 🤝',
       suggestions: ['Subventions', 'DSP', 'Gestion de club']
     },
     {
       id: 'dsp',
       question: 'DSP',
-      answer: 'Délégation de Service Public sportif : nous rédigeons les dossiers de candidature pour les conventions DSP avec les collectivités. Un levier puissant pour sécuriser vos ressources sur le long terme. 📑',
+      answer: 'Délégation de Service Public sportif : nous rédigeons les dossiers de candidature pour les conventions DSP avec les collectivités. Un levier puissant pour sécuriser vos ressources sur le long terme. 📑',
       suggestions: ['Partenariats & sponsors', 'Subventions', 'Contact']
     },
     {
       id: 'tarifs',
       question: 'Tarifs',
-      answer: 'Nos formules démarrent à 199 €/mois — moins cher qu\'un salarié à temps partiel pour une seule tâche. Trois niveaux : Starter (petits clubs), Essentiel (50-200 licenciés), Premium (200+ licenciés). Audit gratuit d\'abord pour voir si on peut vous faire gagner plus que ce que vous payez. 💶',
+      answer: 'Nos formules démarrent à 199 €/mois — moins cher qu\'un salarié à temps partiel pour une seule tâche. Trois formules : Essentiel à 199 € (moins de 50 licenciés), Croissance à 399 € (50 à 200 licenciés), Premium à 699 € (200 licenciés et plus). Audit gratuit d\'abord pour voir si on peut vous faire gagner plus que ce que vous payez. 💶',
       suggestions: ['Devis gratuit', 'Audit gratuit', 'Contact']
     },
     {
       id: 'audit',
       question: 'Audit gratuit',
-      answer: 'Notre audit initial est 100% gratuit et sans engagement. On analyse votre situation, on identifie les subventions manquées, les risques administratifs et les opportunités. Si on ne peut pas vous apporter de valeur, on vous le dit franchement. 🔍',
+      answer: 'Notre audit initial est 100 % gratuit et sans engagement. On analyse votre situation, on identifie les subventions manquées, les risques administratifs et les opportunités. Si on ne peut pas vous apporter de valeur, on vous le dit franchement. 🔍',
       suggestions: ['Tarifs', 'Devis gratuit', 'Contact']
     },
     {
       id: 'devis',
       question: 'Devis gratuit',
-      answer: 'Commencez par l\'audit gratuit ! Remplissez notre formulaire de contact ou envoyez-nous un email. On vous rappelle sous 48h pour un premier échange de 20 minutes — sans engagement, sans commercial agressif. 📞',
+      answer: 'Commencez par l\'audit gratuit ! Remplissez notre formulaire de contact ou envoyez-nous un email. On vous rappelle sous 48 h pour un premier échange de 20 minutes — sans engagement, sans commercial agressif. 📞',
       suggestions: ['Audit gratuit', 'Tarifs', 'Contact']
     },
     {
@@ -103,13 +109,13 @@
     {
       id: 'contact',
       question: 'Contact',
-      answer: 'Contactez-nous par email : contact@cohesifsport.fr ou via notre <a href="#contact" style="color:#C4984A;font-weight:600;text-decoration:underline">formulaire de contact</a>. On vous répond sous 48h ! 📩',
+      answer: 'Contactez-nous par email à <a href="mailto:contact@cohesifsport.fr">contact@cohesifsport.fr</a>, sur <a href="https://wa.me/33756855727" target="_blank" rel="noopener noreferrer">WhatsApp</a> ou via notre <a href="#contact">formulaire de contact</a>. On vous répond sous 48 h ! 📩',
       suggestions: ['Audit gratuit', 'Devis gratuit', 'Tarifs']
     },
     {
       id: 'groupe',
       question: 'Groupe Cohesif',
-      answer: 'Le Groupe Cohesif est un groupe français multi-métiers avec 8 pôles : Cohesif Sport (gestion de clubs), Cohesif Energy (solaire, bornes, PAC), Cohesif BTP (rénovation), Cohesif Auto, Cohesif Commerce, Cohesif Agro, Cohesif Négoce et Cohesif Access. 🏗️',
+      answer: 'Le Groupe Cohesif est un groupe français multi-métiers avec 10 pôles : Cohesif Sport (gestion de clubs), Energy (solaire, LED, bornes), BTP (construction, rénovation), Commerce, Access, Auto, Agro, Négoce, Leasing (financement) et Net (nettoyage). 🏗️',
       suggestions: ['Contact', 'Gestion de club', 'Audit gratuit']
     },
   ];
@@ -117,6 +123,7 @@
   const INITIAL_SUGGESTIONS = [
     '⚽ Gestion de club',
     '💰 Subventions',
+    '🚀 Pack Club 2027',
     '⭐ Academy U6-U18',
     '🏟️ Infrastructure sportive',
     '🔍 Audit gratuit',
@@ -154,8 +161,8 @@
     /* Bulle d'invitation */
     .cohesif-ai-bubble {
       position: absolute;
-      bottom: 88px;
-      right: 0;
+      bottom: 6px;
+      right: 88px;
       background: #fff;
       border: 1px solid #e5e7eb;
       border-radius: 18px 18px 4px 18px;
@@ -164,11 +171,13 @@
       width: 260px;
       opacity: 0;
       transform: translateY(10px) scale(0.95);
-      transition: opacity 0.4s, transform 0.4s;
+      visibility: hidden;
+      transition: opacity 0.4s, transform 0.4s, visibility 0.4s;
       pointer-events: none;
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     }
     .cohesif-ai-bubble.show {
+      visibility: visible;
       opacity: 1;
       transform: translateY(0) scale(1);
       pointer-events: auto;
@@ -190,7 +199,7 @@
     .cohesif-ai-bubble-close:hover { background: #e5e7eb; }
     .cohesif-ai-bubble-name {
       font-size: 12px; font-weight: 700;
-      color: ${BRAND_GOLD};
+      color: #7F5C1D;
       letter-spacing: 1px; text-transform: uppercase;
       margin-bottom: 4px;
     }
@@ -234,7 +243,7 @@
     @keyframes cohesif-ai-pulse {
       0%   { box-shadow: 0 0 0 0 rgba(22,163,74,0.5); }
       70%  { box-shadow: 0 0 0 10px rgba(22,163,74,0); }
-      100% { box-shadow: 0 0 0 0 rgba(22,163,74,0); }
+      100 % { box-shadow: 0 0 0 0 rgba(22,163,74,0); }
     }
 
     /* Fenêtre de chat */
@@ -345,12 +354,12 @@
     }
     .cohesif-ai-msg-user {
       background: ${BRAND_GOLD};
-      color: #fff;
+      color: #111;
       align-self: flex-end;
       border-bottom-right-radius: 4px;
     }
     .cohesif-ai-msg-bot a {
-      color: ${BRAND_GOLD};
+      color: #7F5C1D;
       text-decoration: underline;
       font-weight: 600;
     }
@@ -370,7 +379,7 @@
     .cohesif-ai-typing span:nth-child(2) { animation-delay: 0.2s; }
     .cohesif-ai-typing span:nth-child(3) { animation-delay: 0.4s; }
     @keyframes cohesif-ai-typing-anim {
-      0%, 60%, 100% { opacity: 0.3; transform: translateY(0); }
+      0%, 60%, 100 % { opacity: 0.3; transform: translateY(0); }
       30% { opacity: 1; transform: translateY(-3px); }
     }
 
@@ -405,7 +414,7 @@
     }
     .cohesif-ai-chat-footer-text {
       font-size: 11px;
-      color: #9ca3af;
+      color: #6b7280;
       text-align: center;
       letter-spacing: 0.3px;
     }
@@ -421,7 +430,11 @@
       transition: background 0.15s;
       text-decoration: none;
     }
-    .cohesif-ai-chat-footer-cta:hover { background: ${BRAND_GOLD}; color: #fff; }
+    .cohesif-ai-chat-footer-cta:hover { background: ${BRAND_GOLD}; color: #111; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cohesif-ai-assistant *, .cohesif-mobile-sticky-cta { animation: none !important; transition: none !important; }
+    }
 
     /* Mobile sticky CTA */
     .cohesif-mobile-sticky-cta { display: none; }
@@ -429,7 +442,6 @@
     @media (max-width: 768px) {
       .cohesif-ai-assistant { bottom: 90px; right: 16px; }
       .cohesif-ai-avatar { width: 56px; height: 56px; }
-      .cohesif-ai-bubble { bottom: 72px; width: 240px; }
       .cohesif-ai-chat { bottom: 72px; width: calc(100vw - 32px); height: 70vh; }
 
       .cohesif-mobile-sticky-cta {
@@ -446,10 +458,12 @@
         box-shadow: 0 12px 40px rgba(0,0,0,0.25),
                     0 0 0 1px rgba(255,255,255,0.05);
         transform: translateY(120%);
-        transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        margin-bottom: -16px;
+        visibility: hidden;
+        transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.5s;
         text-decoration: none;
       }
-      .cohesif-mobile-sticky-cta.visible { transform: translateY(0); }
+      .cohesif-mobile-sticky-cta.visible { transform: translateY(0); margin-bottom: 0; visibility: visible; }
       .cohesif-mobile-sticky-cta-text {
         color: #fff;
         font-size: 14px; font-weight: 600;
@@ -464,7 +478,7 @@
       }
       .cohesif-mobile-sticky-cta-btn {
         background: ${BRAND_GOLD};
-        color: #fff;
+        color: #111;
         font-size: 13px; font-weight: 700;
         padding: 12px 18px;
         border-radius: 999px;
@@ -488,30 +502,30 @@
       <div class="cohesif-ai-assistant">
 
         <div class="cohesif-ai-bubble">
-          <button class="cohesif-ai-bubble-close" title="Fermer">&#x2715;</button>
+          <button type="button" class="cohesif-ai-bubble-close" aria-label="Fermer la bulle">&#x2715;</button>
           <div class="cohesif-ai-bubble-name">COHESIF SPORT</div>
-          <div class="cohesif-ai-bubble-text">Besoin d'aide pour votre club ? Posez vos questions !</div>
+          <div class="cohesif-ai-bubble-text">Besoin d'aide pour votre club ? Hugo vous répond.</div>
         </div>
 
-        <button class="cohesif-ai-avatar" title="Parler à Hugo">
+        <button type="button" class="cohesif-ai-avatar" title="Parler à Hugo" aria-label="Ouvrir l'assistant Hugo" aria-expanded="false" aria-controls="cohesif-ai-chat">
           ${AVATAR_SVG}
-          <div class="cohesif-ai-avatar-status"></div>
+          <span class="cohesif-ai-avatar-status"></span>
         </button>
 
-        <div class="cohesif-ai-chat">
+        <div class="cohesif-ai-chat" id="cohesif-ai-chat" role="dialog" aria-label="Assistant Cohesif Sport">
           <div class="cohesif-ai-chat-header">
             <div class="cohesif-ai-chat-mini-avatar">${AVATAR_SVG}</div>
             <div class="cohesif-ai-chat-info">
-              <div class="cohesif-ai-chat-name">Hugo &mdash; Conseiller Cohesif Sport</div>
-              <div class="cohesif-ai-chat-status">En ligne &middot; R&eacute;pond instantan&eacute;ment</div>
+              <div class="cohesif-ai-chat-name">Hugo &mdash; Assistant Cohesif Sport</div>
+              <div class="cohesif-ai-chat-status">R&eacute;ponses automatiques imm&eacute;diates</div>
             </div>
-            <button class="cohesif-ai-chat-close" title="Fermer">&#x2715;</button>
+            <button type="button" class="cohesif-ai-chat-close" aria-label="Fermer l'assistant">&#x2715;</button>
           </div>
 
-          <div class="cohesif-ai-chat-body"></div>
+          <div class="cohesif-ai-chat-body" aria-live="polite"></div>
 
           <div class="cohesif-ai-chat-footer">
-            <div class="cohesif-ai-chat-footer-text">Propuls&eacute; par IA &middot; Cohesif Sport</div>
+            <div class="cohesif-ai-chat-footer-text">Assistant automatique &middot; Cohesif Sport</div>
             <a href="#contact" class="cohesif-ai-chat-footer-cta">Audit gratuit sans engagement</a>
           </div>
         </div>
@@ -538,34 +552,44 @@
 
     let chatOpen = false;
 
-    setTimeout(function () {
-      if (!chatOpen) bubble.classList.add('show');
-    }, 3000);
+    // Bulle d'invitation : sur ordinateur, une seule fois par visite.
+    let bubbleSeen = false;
+    try { bubbleSeen = sessionStorage.getItem('cohesif_bulle') === '1'; } catch (e) {}
+    if (!bubbleSeen && window.matchMedia('(min-width: 769px)').matches) {
+      setTimeout(function () {
+        if (chatOpen) return;
+        bubble.classList.add('show');
+        try { sessionStorage.setItem('cohesif_bulle', '1'); } catch (e) {}
+        setTimeout(function () { bubble.classList.remove('show'); }, 10000);
+      }, 3000);
+    }
 
-    bubbleClose.addEventListener('click', function (e) {
-      e.stopPropagation();
-      bubble.classList.remove('show');
-    });
+    bubbleClose.addEventListener('click', function () { bubble.classList.remove('show'); });
 
-    avatar.addEventListener('click', function () {
-      chatOpen = !chatOpen;
-      if (chatOpen) {
-        chatWindow.classList.add('open');
+    function setChat(open) {
+      chatOpen = open;
+      chatWindow.classList.toggle('open', open);
+      avatar.setAttribute('aria-expanded', String(open));
+      avatar.setAttribute('aria-label', open ? "Fermer l'assistant Hugo" : "Ouvrir l'assistant Hugo");
+      if (open) {
         bubble.classList.remove('show');
         initChat();
-      } else {
-        chatWindow.classList.remove('open');
       }
-    });
+    }
 
-    chatClose.addEventListener('click', function () {
-      chatOpen = false;
-      chatWindow.classList.remove('open');
+    avatar.addEventListener('click', function () { setChat(!chatOpen); });
+    chatClose.addEventListener('click', function () { setChat(false); avatar.focus(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && chatOpen) { setChat(false); avatar.focus(); }
+    });
+    // Un lien vers une section du site referme la fenêtre pour laisser voir la page.
+    chatWindow.addEventListener('click', function (e) {
+      if (e.target.closest('a[href^="#"]')) setChat(false);
     });
 
     function initChat() {
       if (chatBody.children.length === 0) {
-        addBotMsg('Bonjour ! 👋 Je suis Hugo, votre conseiller Cohesif Sport. Gestion de club, subventions, academy, infrastructure — je réponds à toutes vos questions. Par où on commence ?');
+        addBotMsg('Bonjour ! 👋 Je suis Hugo, l\'assistant automatique de Cohesif Sport. Choisissez un sujet ci-dessous : gestion de club, subventions, academy, infrastructure… Par où on commence ?');
         setTimeout(function () { showSuggestions(INITIAL_SUGGESTIONS); }, 400);
       }
     }
@@ -605,6 +629,7 @@
       container.className = 'cohesif-ai-suggestions';
       list.forEach(function (text) {
         var btn = document.createElement('button');
+        btn.type = 'button';
         btn.className = 'cohesif-ai-suggestion';
         btn.textContent = text;
         btn.addEventListener('click', function () { handleInput(text); });
@@ -618,7 +643,7 @@
       addUserMsg(text);
       showTyping();
 
-      var clean = text.replace(/[\u{1F300}-\u{1FFFF}]|\p{Emoji}/gu, '').trim().toLowerCase();
+      var clean = text.replace(/[\p{Extended_Pictographic}\u{FE0F}]/gu, '').trim().toLowerCase();
       var faq = null;
       for (var i = 0; i < faqData.length; i++) {
         var q = faqData[i].question.toLowerCase();
@@ -631,7 +656,7 @@
           addBotMsg(faq.answer);
           setTimeout(function () { showSuggestions(faq.suggestions); }, 300);
         } else {
-          addBotMsg('Je ne suis pas sûr de comprendre. Voici les sujets sur lesquels je peux vous aider :');
+          addBotMsg('Je ne suis pas sûr de comprendre. Voici les sujets sur lesquels je peux vous aider :');
           setTimeout(function () { showSuggestions(INITIAL_SUGGESTIONS); }, 300);
         }
       }, 700 + Math.random() * 300);
@@ -639,11 +664,10 @@
 
     function toggleMobileCta() {
       if (!mobileCta) return;
-      if (window.scrollY > 300) {
-        mobileCta.classList.add('visible');
-      } else {
-        mobileCta.classList.remove('visible');
-      }
+      // Masquée en haut de page et dès que le formulaire est atteint.
+      var contact = document.getElementById('contact');
+      var atForm = contact && contact.getBoundingClientRect().top < window.innerHeight * 0.8;
+      mobileCta.classList.toggle('visible', window.scrollY > 300 && !atForm);
     }
     window.addEventListener('scroll', toggleMobileCta, { passive: true });
     toggleMobileCta();
