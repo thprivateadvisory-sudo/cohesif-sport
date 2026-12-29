@@ -31,7 +31,7 @@
     {
       id: 'subventions',
       question: 'Subventions',
-      answer: 'Nous identifions et montons les dossiers de subvention pour votre club : Agence nationale du Sport (ANS), aides de la FFF, collectivités locales, fonds régionaux. Beaucoup de clubs laissent des milliers d\'euros sur la table par manque de temps — on s\'en occupe. 💰',
+      answer: 'Nous identifions et montons les dossiers de subvention pour votre club : Agence nationale du Sport (ANS), aides de la FFF, collectivités locales, fonds régionaux. Beaucoup de clubs laissent des milliers d\'euros sur la table par manque de temps — on s\'en occupe. Voir <a href="/subventions-club-football/">le guide des aides 2027</a>. 💰',
       suggestions: ['Gestion de club', 'Infrastructure', 'Devis gratuit']
     },
     {
