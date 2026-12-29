@@ -13,7 +13,7 @@
     {
       id: 'gestion',
       question: 'Gestion de club',
-      answer: 'Cohesif Sport prend en charge toute l\'administration de votre club : affiliations FFF, licences, déclarations annuelles, conformité réglementaire. Vous gérez le terrain, on gère les papiers. ⚽',
+      answer: 'Cohesif Sport prend en charge toute l\'administration de votre club : affiliations FFF, licences, déclarations annuelles, conformité réglementaire. Vous gérez le terrain, on gère les papiers. <a href="/gestion-administrative-club-football/">Voir le détail</a>. ⚽',
       suggestions: ['Affiliations FFF', 'Subventions', 'Tarifs']
     },
     {
@@ -37,7 +37,7 @@
     {
       id: 'academy',
       question: 'Academy U6-U18',
-      answer: 'Nous développons et gérons votre académie football : programme pédagogique U6 à U18, stages intensifs, analyse vidéo, suivi individuel, détection. Une structure pro pour vos jeunes talents. ⭐',
+      answer: 'Nous développons et gérons votre académie football : programme pédagogique U6 à U18, stages intensifs, analyse vidéo, suivi individuel, détection. Une structure pro pour vos jeunes talents. <a href="/academy-football-jeunes/">Programme et tarifs</a>. ⭐',
       suggestions: ['Stages football', 'Programme Elite', 'Tarifs']
     },
     {
@@ -79,7 +79,7 @@
     {
       id: 'dsp',
       question: 'DSP',
-      answer: 'Délégation de Service Public sportif : nous rédigeons les dossiers de candidature pour les conventions DSP avec les collectivités. Un levier puissant pour sécuriser vos ressources sur le long terme. 📑',
+      answer: 'Délégation de Service Public sportif : nous rédigeons les dossiers de candidature pour les conventions DSP avec les collectivités. Un levier puissant pour sécuriser vos ressources sur le long terme. <a href="/collectivites-gestion-equipement-sportif/">Comparer les contrats</a>. 📑',
       suggestions: ['Partenariats & sponsors', 'Subventions', 'Contact']
     },
     {
