@@ -37,7 +37,7 @@
     {
       id: 'academy',
       question: 'Academy U6-U18',
-      answer: 'Nous développons et gérons votre académie football : programme pédagogique U6 à U18, stages intensifs, analyse vidéo, suivi individuel, détection. Une structure pro pour vos jeunes talents. <a href="/academy-football-jeunes/">Programme et tarifs</a>. ⭐',
+      answer: 'Nous développons et gérons votre académie football : programme pédagogique U6 à U18, stages intensifs, analyse vidéo, suivi individuel, détection. Une structure pro pour vos jeunes talents. ⭐',
       suggestions: ['Stages football', 'Programme Elite', 'Tarifs']
     },
     {
